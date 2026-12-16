@@ -1,5 +1,7 @@
 # Password Strength Checker | فاحص قوة كلمة المرور
 
+[![CI](https://github.com/DarkSoul-96/password-strength-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/password-strength-checker/actions/workflows/ci.yml)
+
 A tiny, dependency-free Python tool that estimates password strength
 **locally** — your password never leaves your machine. It reports a score,
 estimated entropy, and practical advice (common words, sequences, repeats,
